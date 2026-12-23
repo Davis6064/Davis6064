@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there, I'm Davis6064
 
-<!--
-**Davis6064/Davis6064** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer · German & Korean
 
-Here are some ideas to get you started:
+I'm a full-stack developer. Weekend hacker. Writing from Novi Sad Serbia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Daily drivers
+
+- `JavaScript & Node.js`
+- `Go & Docker`
+- `TypeScript & React`
+- `TypeScript & Next.js`
+- `C`
+
+## Who am I
+
+- 🔭 Currently building a browser extension
+- 🌱 Learning Thai and English
+- 📍 Based in Novi Sad Serbia
+
+## Beyond code
+
+- Loves cooking and running
+- Always up for a good book recommendation
+
+## Spoken languages
+
+- Conversational Greek
+
+## What I'm up to
+
+- 📚 Learning Ruby and OCaml
+- 🔨 Building a tool that scratches my own itch
+
+## Things I'm into
+
+- distributed systems
+- debugging
